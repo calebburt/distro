@@ -1,0 +1,6 @@
+[submodule "vendor/glibc"]
+	path = vendor/glibc
+	url = git://sourceware.org/git/glibc.git
+[submodule "vendor/linux"]
+	path = vendor/linux
+	url = https://github.com/torvalds/linux.git
