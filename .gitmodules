@@ -4,3 +4,9 @@
 [submodule "vendor/linux"]
 	path = vendor/linux
 	url = https://github.com/torvalds/linux.git
+[submodule "vendor/gcc"]
+	path = vendor/gcc
+	url = https://gcc.gnu.org/git/gcc.git
+[submodule "repo/vendor/packages"]
+	path = repo/vendor/packages
+	url = https://github.com/calebburt/packages
