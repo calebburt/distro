@@ -1,3 +1,8 @@
 /build/
 /sysroots/
 /toolchains/
+/repo/out/
+/repo/tool/
+/repo/build/
+/repo/__pycache__/
+/vendor/coreutils/
