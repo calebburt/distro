@@ -13,3 +13,6 @@
 [submodule "vendor/bash"]
 	path = vendor/bash
 	url = https://git.savannah.gnu.org/git/bash.git
+[submodule "vendor/initit"]
+	path = vendor/initit
+	url = https://github.com/calebburt/initit
